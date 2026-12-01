@@ -376,13 +376,7 @@
             <span class="live-badge"><span class="status-dot" aria-hidden="true"></span>LIVE on Montra</span>
           </div>
           <div class="hero-actions">
-            <a class="btn btn-gold" href="https://montramarkets.xyz/token/0xb7595111368d7eeaa677c91e5c21c522dff7a878" target="_blank" rel="noopener">Trade on Montra</a>
             <button class="btn btn-ghost" id="copy-ticker" type="button">Copy $HELISUM</button>
-          </div>
-          <div class="ca-bar">
-            <span class="ca-label">Contract · Elysium</span>
-            <span class="ca-address">0xb7595111368d7eeaa677c91e5c21c522dff7a878</span>
-            <button class="copy-btn" id="copy-ca" type="button" style="margin-left:0">Copy</button>
           </div>
           <p class="hero-note">Built on Elysium · Live on Montra since 1 December 2026 · Paired with HYPE</p>
         </div>
@@ -412,7 +406,7 @@
             <div class="stat-label">Pair · Elysium</div>
           </div>
         </div>
-        <p class="stats-note" id="stats-note">Live figures from Montra, refreshed every 5 minutes.</p>
+        <p class="stats-note" id="stats-note">Launch figures from 1 December 2026 — live refresh paused for now.</p>
       </div>
 
       <!-- STORY -->
@@ -506,7 +500,7 @@
           </div>
           <div class="tk-row">
             <div class="tk-key">Contract address</div>
-            <div class="tk-val"><span class="ca-inline">0xb7595111368d7eeaa677c91e5c21c522dff7a878</span><button class="copy-btn" id="copy-ca-2" type="button">Copy</button><br /><span style="color:var(--sage); font-size:0.98rem">Elysium Network — the only real $HELISUM contract</span></div>
+            <div class="tk-val">To be announced<br /><span style="color:var(--sage); font-size:0.98rem">Elysium Network — new contract address coming soon</span></div>
           </div>
         </div>
       </section>
@@ -562,7 +556,7 @@
           </li>
         </ol>
         <div class="impostor reveal">
-          <p><b>Beware of impostors.</b> $HELISUM is live, and there is exactly one real contract: <span class="ca-inline">0xb7595111368d7eeaa677c91e5c21c522dff7a878</span> on the Elysium Network. Any other address, presale, or token claiming to be Helisum is not Helisum.</p>
+          <p><b>Beware of impostors.</b> The official $HELISUM contract address is being updated and will be published here. Any other address, presale, or token claiming to be Helisum is not Helisum.</p>
         </div>
       </section>
 
@@ -576,7 +570,7 @@
         <div class="faq">
           <details class="reveal">
             <summary>Is $HELISUM live yet?</summary>
-            <p>Yes. $HELISUM went live on Montra on 1 December 2026. The contract address is <span class="ca-inline">0xb7595111368d7eeaa677c91e5c21c522dff7a878</span> on the Elysium Network — <a href="https://montramarkets.xyz/token/0xb7595111368d7eeaa677c91e5c21c522dff7a878" target="_blank" rel="noopener">trade it on Montra</a>.</p>
+            <p>Yes. $HELISUM went live on Montra on 1 December 2026. The contract address is being updated and will be published here soon.</p>
           </details>
           <details class="reveal">
             <summary>Where and how did it launch?</summary>
@@ -592,7 +586,7 @@
           </details>
           <details class="reveal">
             <summary>How do I know the real token from a copy?</summary>
-            <p>There is only one real $HELISUM contract: <span class="ca-inline">0xb7595111368d7eeaa677c91e5c21c522dff7a878</span> on the Elysium Network, published on this page. Any other “Helisum” token, presale, or airdrop is an impostor — always check the address before you trade.</p>
+            <p>The official $HELISUM contract address is being updated and will be published on this page. Any other “Helisum” token, presale, or airdrop is an impostor — always check the address before you trade.</p>
           </details>
         </div>
       </section>
@@ -604,12 +598,11 @@
         <p class="footer-ave">AVE HELISVM</p>
         <p class="footer-bio">$HELISUM — the Eternal City, onchain. Every holder owns a stone of the aqueduct. Built on Elysium.</p>
         <div class="footer-links">
-          <a href="https://montramarkets.xyz/token/0xb7595111368d7eeaa677c91e5c21c522dff7a878" target="_blank" rel="noopener">Trade on Montra</a>
           <a href="#tokenomics">Tokenomics</a>
           <a href="#launch">Road to launch</a>
           <a href="#top">Back to top</a>
         </div>
-        <p class="disclaimer">Helisum is a live token on Montra (Elysium Network), launched 1 December 2026. Nothing on this page is financial advice. The only official contract address is 0xb7595111368d7eeaa677c91e5c21c522dff7a878 — always verify it on this page before trading, as impostor tokens exist. Cryptocurrencies are volatile and can lose all value — never spend what you cannot afford to lose.</p>
+        <p class="disclaimer">Helisum is a live token on Montra (Elysium Network), launched 1 December 2026. Nothing on this page is financial advice. The official contract address will be published on this page once updated — always verify it here before trading, as impostor tokens exist. Cryptocurrencies are volatile and can lose all value — never spend what you cannot afford to lose.</p>
         <p class="copyright">© 2026 Helisum · The Eternal City, onchain · Built on Elysium</p>
       </div>
     </footer>
@@ -647,44 +640,9 @@
             }
           });
         }
-        var CONTRACT = '0xb7595111368d7eeaa677c91e5c21c522dff7a878';
         wireCopy('copy-ticker', '$HELISUM', 'Copied — $HELISUM');
         wireCopy('copy-ticker-2', '$HELISUM');
-        wireCopy('copy-ca', CONTRACT, 'Copied');
-        wireCopy('copy-ca-2', CONTRACT, 'Copied');
 
-        /* Live market figures from the Montra API. The values baked into
-           the HTML are the verified launch figures (price $0.0000028,
-           market cap $2,797, 1 holder) and stay in place whenever the
-           API cannot be reached. */
-        function fmtPrice(n) {
-          if (typeof n !== 'number' || !isFinite(n) || n <= 0) return null;
-          if (n >= 1) return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-          if (n >= 0.01) return '$' + n.toFixed(4);
-          var s = n.toFixed(10).replace(/0+$/, '');
-          if (s.charAt(s.length - 1) === '.') s += '0';
-          return '$' + s;
-        }
-        function fmtMoney(n) {
-          if (typeof n !== 'number' || !isFinite(n) || n < 0) return null;
-          return '$' + Math.round(n).toLocaleString('en-US');
-        }
-        function refreshStats() {
-          if (!window.fetch) return;
-          fetch('https://api.montramarkets.xyz/api/tokens/' + CONTRACT, { cache: 'no-store' })
-            .then(function (res) { if (!res.ok) throw new Error('bad status'); return res.json(); })
-            .then(function (d) {
-              var price = fmtPrice(d.priceUsd);
-              var mcap = fmtMoney(d.marketCapUsd);
-              var holders = (typeof d.holders === 'number' && isFinite(d.holders)) ? String(d.holders) : null;
-              if (price) document.getElementById('stat-price').textContent = price;
-              if (mcap) document.getElementById('stat-mcap').textContent = mcap;
-              if (holders) document.getElementById('stat-holders').textContent = holders;
-            })
-            .catch(function () { /* keep launch figures */ });
-        }
-        refreshStats();
-        setInterval(refreshStats, 5 * 60 * 1000);
 
         var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var items = document.querySelectorAll('.reveal');
